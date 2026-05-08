@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách nhân viên</title>
+</head>
+<body>
+<table>
+    <tr>
+        <th>STT</th>
+        <th>FullName</th>
+        <th>Position</th>
+        <th>Salary</th>
+        <th>Avatar</th>
+        <th>Actions</th>
+    </tr>
+    <tr th:each="employee : ${employees}">
+        <td th:text="${employee.getId()}"></td>
+        <td th:text="${employee.getFullName()}"></td>
+        <td th:text="${employee.getPosition()}"></td>
+        <td th:text="${employee.getSalary()}"></td>
+        <td th:text="${employee.getAvatar()}"></td>
+        <td>
+            <a href="">Sửa</a>
+            <a href="/employees/delete/id=${employee:id}" methods="">Xoá</a>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form tạo mới nhân viên</title>
+</head>
+<body>
+<table>
+    <form th:action="/employees/create" th:object="${employee}" th:method="post">
+        <div>
+            <label for="id">Id: </label>
+            <input type="text" id="id">
+        </div>
+        <div>
+            <label for="fullName">Full name: </label>
+            <input type="text" id="fullName">
+        </div>
+        <div>
+            <label for="position">Position: </label>
+            <input type="text" id="position">
+        </div>
+        <div>
+            <label for="salary">Salary: </label>
+            <input type="text" id="salary">
+        </div>
+        <div>
+            <label for="avatar">avatar: </label>
+            <input type="text" id="avatar">
+        </div>
+    </form>
+</table>
+</body>
+</html>
